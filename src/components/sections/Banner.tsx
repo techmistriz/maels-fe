@@ -7,6 +7,7 @@ import { EVENT_CONFIG } from "@/src/config/event";
 import Link from "next/link";
 import { formatDateWithOrdinal } from "@/src/utils/date";
 import { motion } from "framer-motion";
+import { DotsRow } from "../ui/DotsRow";
 
 const BANNER_BG = "#2E2E2E";
 const BANNER_LOGO = "/Concept-3.jpg";
@@ -257,6 +258,11 @@ export default function Banner() {
               <span>Contact Us</span>
             </Link>
           </motion.div>
+          {/* Dots */}
+          <div className="dots-group mt-4 hidden translate-x-[8px] sm:translate-x-[12px] md:block md:translate-x-[55px]">
+            <DotsRow className="mt-4 max-md:mt-3 max-sm:mt-6" />
+            <DotsRow className="mt-3 max-sm:mt-2" />
+          </div>
         </motion.div>
       </div>
     </section>
