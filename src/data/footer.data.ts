@@ -20,16 +20,16 @@ export interface ExploreLink {
 
 export const contactPeople: ContactPerson[] = [
   {
-    name: "Bhupinder Kaur",
-    role: "Sr. Manager – Brand Innovation",
-    email: "bhupinder@witnesslive.in",
-    phone: "+91-9654155065",
-  },
-  {
     name: "Neelima Maheshwari",
     role: "Sr. Manager – Brand Innovation",
     email: "neelima.maheshwari@witnesslive.in",
     phone: "+91-8800841600",
+  },
+  {
+    name: "Bhupinder Kaur",
+    role: "Sr. Manager – Brand Innovation",
+    email: "bhupinder@witnesslive.in",
+    phone: "+91-9654155065",
   },
 ];
 
