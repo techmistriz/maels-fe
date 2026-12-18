@@ -90,43 +90,21 @@ export default function Sponsors() {
 
         {!loading && !error && sponsors.length > 0 && (
           <div className="mx-auto mt-[55px] max-w-[1130px]">
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
-              {sponsors.map((item, index) => {
-                const sponsor = item.sponsor;
-
-                return (
-                  <div
-                    key={item.id}
-                    className="group relative flex h-[156px] flex-col items-center justify-center border border-[#e1e8f1] bg-white px-4 transition-all duration-300 hover:z-10"
-                    style={{ animationDelay: `${index * 0.15}s` }}
-                  >
-                    <p className="absolute left-0 right-0 top-[11px] text-center text-[16px] font-semibold text-[#777]">
-                      {sponsor.sponsor_type}
-                    </p>
-
-                    <div className="relative mt-[12px] h-[75px] w-[180px]">
-                      {sponsor.image && (
-                        <a
-                          href={sponsor.website_url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          aria-label={`Visit ${sponsor.title} website`}
-                          className="block h-full w-full"
-                        >
-                          <Image
-                            src={getSponsorImageUrl(sponsor.image)}
-                            alt={sponsor.title}
-                            fill
-                            sizes="180px"
-                            className="cursor-pointer object-contain"
-                          />
-                        </a>
-                      )}
-                    </div>
-                  </div>
-                );
-              })}
+            {/* First sponsor: centered on top, same width as one grid cell */}
+            <div className="flex justify-center">
+              <div className="w-full sm:w-1/2 lg:w-1/4">
+                <SponsorCard item={sponsors[0]} index={0} />
+              </div>
             </div>
+
+            {/* Remaining sponsors: normal grid */}
+            {sponsors.length > 1 && (
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+                {sponsors.slice(1).map((item, index) => (
+                  <SponsorCard key={item.id} item={item} index={index + 1} />
+                ))}
+              </div>
+            )}
           </div>
         )}
 
@@ -222,5 +200,52 @@ export default function Sponsors() {
         }
       `}</style>
     </section>
+  );
+}
+
+interface SponsorDetails {
+  title: string;
+  sponsor_type: string;
+  image: string | null;
+  website_url: string;
+}
+
+interface SponsorItem {
+  id: number | string;
+  sponsor: SponsorDetails;
+}
+
+function SponsorCard({ item, index }: { item: SponsorItem; index: number }) {
+  const sponsor = item.sponsor;
+
+  return (
+    <div
+      className="group relative flex h-[156px] flex-col items-center justify-center border border-[#e1e8f1] bg-white px-4 transition-all duration-300 hover:z-10"
+      style={{ animationDelay: `${index * 0.15}s` }}
+    >
+      <p className="absolute left-0 right-0 top-[11px] text-center text-[16px] font-semibold text-[#777]">
+        {sponsor.sponsor_type}
+      </p>
+
+      <div className="relative mt-[12px] h-[75px] w-[180px]">
+        {sponsor.image && (
+          <a
+            href={sponsor.website_url}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Visit ${sponsor.title} website`}
+            className="block h-full w-full"
+          >
+            <Image
+              src={getSponsorImageUrl(sponsor.image)}
+              alt={sponsor.title}
+              fill
+              sizes="180px"
+              className="cursor-pointer object-contain"
+            />
+          </a>
+        )}
+      </div>
+    </div>
   );
 }

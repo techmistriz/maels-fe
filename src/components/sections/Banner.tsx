@@ -188,7 +188,7 @@ export default function Banner() {
             className="flex h-[106px] w-full shrink-0 items-center justify-center sm:mt-4 max-md:h-auto max-md:min-h-[90px] max-md:mt-4 max-sm:mt-2 max-sm:min-h-0 max-sm:px-1"
           >
             {!loading && event && (
-              <h1 className="max-w-295 font-poppins text-[48px] font-extrabold leading-[1.18] tracking-[-1px] text-white max-lg:text-[42px] max-md:max-w-[700px] max-md:text-[36px] max-md:leading-[1.2] max-sm:text-[27px] max-sm:leading-[1.25] max-sm:tracking-normal">
+              <h1 className="max-w-295 font-poppins text-[46px] font-extrabold leading-[1.18] tracking-[-1px] text-white max-lg:text-[42px] max-md:max-w-[700px] max-md:text-[36px] max-md:leading-[1.2] max-sm:text-[27px] max-sm:leading-[1.25] max-sm:tracking-normal">
                 {event.title}
               </h1>
             )}
@@ -214,7 +214,7 @@ export default function Banner() {
               className="flex h-auto min-h-[100px] w-full shrink-0 items-center justify-center max-md:min-h-0 max-sm:mt-5"
             >
               {!loading && event && (
-                <p className="mt-12 max-w-[720px] font-archivo text-[16px] font-normal leading-[1.65] text-white max-lg:mt-10 max-md:mt-7 max-md:max-w-[650px] max-md:text-[15px] max-sm:mt-0 max-sm:max-w-[340px] max-sm:text-[14px] max-sm:leading-[1.7]">
+                <p className="mt-8 max-w-[720px] font-archivo text-[16px] font-normal leading-[1.65] text-white max-lg:mt-10 max-md:mt-7 max-md:max-w-[650px] max-md:text-[15px] max-sm:mt-0 max-sm:max-w-[340px] max-sm:text-[14px] max-sm:leading-[1.7]">
                   The 2026 Edition was a massive success and we now look forward
                   to the 2027 Edition.
                   <br />

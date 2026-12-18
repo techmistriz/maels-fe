@@ -63,7 +63,7 @@ export default function ContactUs() {
         throw new Error("reCAPTCHA is not ready. Please try again.");
       }
 
-      const captcha = await executeRecaptcha("contact_us");
+      const captcha = await executeRecaptcha("submit");
 
       await submitContactUs({
         event_type_id: String(APP_EVENT_TYPE),
@@ -135,7 +135,7 @@ export default function ContactUs() {
                 # Have Questions?
               </p>
 
-              <h2 className="text-[48px] font-bold leading-[1.15] text-[#536b98] sm:text-[56px] max-sm:text-[38px]">
+              <h2 className="text-[48px] font-bold leading-[1.15] text-[#1A1A1A] sm:text-[56px] max-sm:text-[38px]">
                 Drop us a Line
               </h2>
             </div>
@@ -222,45 +222,8 @@ export default function ContactUs() {
             </div>
 
             {/* Right side Dark Contact Info Card */}
-            <div className="flex w-full flex-col justify-evenly rounded-sm bg-[#4a5f87] px-4 py-4 text-white shadow-[0_5px_25px_rgba(0,0,0,0.05)] sm:px-2 lg:min-h-[600px] lg:w-[28%]">
+            <div className="flex w-full flex-col justify-evenly rounded-sm bg-[#1A1A1A] px-4 py-4 text-white shadow-[0_5px_25px_rgba(0,0,0,0.05)] sm:px-2 lg:min-h-[600px] lg:w-[28%]">
               {/* Contact 1 */}
-              <div className="flex flex-col items-center text-center">
-                <div className="mb-2 text-white/90">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    className="h-7 w-7"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={1.8}
-                      d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
-                    />
-                  </svg>
-                </div>
-                <h4 className="text-[17px] sm:text-[18px] font-bold tracking-wide">
-                  Bhupinder Kaur
-                </h4>
-                <p className="mt-1 text-[13px] sm:text-[15px] text-white/90">
-                  E:{" "}
-                  <a
-                    href="mailto:bhupinder@witnesslive.in"
-                    className="hover:underline"
-                  >
-                    bhupinder@witnesslive.in
-                  </a>
-                </p>
-                <p className="text-[13px] text-white/90 sm:text-[15px]">
-                  T: +91-9654155065
-                </p>
-              </div>
-
-              <hr className="my-0 w-full border-t border-white/70" />
-
-              {/* Contact 2 */}
               <div className="flex flex-col items-center text-center">
                 <div className="mb-2 text-white/90">
                   <svg
@@ -292,6 +255,43 @@ export default function ContactUs() {
                 </p>
                 <p className="text-[13px] text-white/90 sm:text-[15px]">
                   T: +91-8800841600
+                </p>
+              </div>
+
+              <hr className="my-0 w-full border-t border-white/70" />
+
+              {/* Contact 2 */}
+              <div className="flex flex-col items-center text-center">
+                <div className="mb-2 text-white/90">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    className="h-7 w-7"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={1.8}
+                      d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
+                    />
+                  </svg>
+                </div>
+                <h4 className="text-[17px] sm:text-[18px] font-bold tracking-wide">
+                  Bhupinder Kaur
+                </h4>
+                <p className="mt-1 text-[13px] sm:text-[15px] text-white/90">
+                  E:{" "}
+                  <a
+                    href="mailto:bhupinder@witnesslive.in"
+                    className="hover:underline"
+                  >
+                    bhupinder@witnesslive.in
+                  </a>
+                </p>
+                <p className="text-[13px] text-white/90 sm:text-[15px]">
+                  T: +91-9654155065
                 </p>
               </div>
 
