@@ -94,7 +94,7 @@ export default function Agenda() {
 
         <div className="relative w-full">
           {/* Dynamic Event Title */}
-          <div className="relative z-10 mx-auto flex min-h-[65px] w-full max-w-[630px] items-center justify-center bg-[#1a1a1a] px-4 py-3 text-center shadow-sm sm:min-h-[80px] sm:px-5 sm:py-4">
+          <div className="relative z-10 mx-auto flex min-h-[65px] w-full max-w-[900px] items-center justify-center bg-[#1a1a1a] px-4 py-3 text-center shadow-sm sm:min-h-[80px] sm:px-5 sm:py-4">
             <p className="font-archivo text-[13px] font-medium leading-[1.4] text-white sm:text-[18px]">
               {event?.title || agendaContent.fallbackEventTitle}
             </p>
