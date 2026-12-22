@@ -175,18 +175,6 @@ export default function Footer() {
               Lex Witness – India’s 1st Magazine on Legal &amp; Corporate
               Affairs
             </strong>
-
-            <div>
-              <span className="font-normal text-[#ddd]">
-                A Unit of SriGro Interactive Pvt Ltd. | Image Courtesy:{" "}
-              </span>
-              <a
-                href="https://pexels.com/"
-                className="text-[#777] hover:text-[#C62027]"
-              >
-                pexels.com
-              </a>
-            </div>
           </div>
 
           {/* Separator */}
