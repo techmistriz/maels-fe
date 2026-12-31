@@ -63,7 +63,7 @@ export default function PastEditionsBanner() {
           {/* Heading */}
 
           <div className="mb-15 text-center">
-            <p className="mb-4 font-poppins text-[32px] font-semibold leading-tight text-[#C62027] md:text-[32px]">
+            <p className="mb-4 font-poppins text-[32px] font-semibold leading-tight text-[#d52f39] md:text-[32px]">
               The Lex Witness Media, Advertising & Entertainment Legal Summit
             </p>
 
@@ -111,7 +111,7 @@ export default function PastEditionsBanner() {
                     </h3>
 
                     {edition.city?.name && (
-                      <p className="mt-1 font-poppins text-[16px] font-medium text-[#C62027]">
+                      <p className="mt-1 font-poppins text-[16px] font-medium text-[#d52f39]">
                         {edition.city.name}
                       </p>
                     )}

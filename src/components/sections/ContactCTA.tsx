@@ -85,9 +85,9 @@ export default function ContactCTA() {
               onClick={(event) =>
                 handleNavigationClick(event, actionButton.href)
               }
-              className="group inline-flex h-[64px] w-full max-w-[260px] items-center justify-center gap-2 rounded-[6px] border-2 border-[#c9060a] bg-[#c9060a] px-[27px] font-archivo text-[16px] font-bold text-white transition-all duration-300 hover:bg-white hover:text-[#C62027] hover:shadow-lg sm:w-auto sm:min-w-[220px]"
+              className="group inline-flex h-[64px] w-full max-w-[260px] items-center justify-center gap-2 rounded-[6px] border-2 border-[#d52f39] bg-[#d52f39] px-[27px] font-archivo text-[16px] font-bold text-white transition-all duration-300 hover:bg-white hover:text-[#d52f39] hover:shadow-lg sm:w-auto sm:min-w-[220px]"
             >
-              <GalleryIcon className="shrink-0 text-white transition-colors duration-300 group-hover:text-[#c9060a]" />
+              <GalleryIcon className="shrink-0 text-white transition-colors duration-300 group-hover:text-[#d52f39]" />
               <span>{actionButton.label}</span>
             </a>
 
@@ -95,7 +95,7 @@ export default function ContactCTA() {
             {/* <Link
               href="/#agenda"
               onClick={(event) => handleNavigationClick(event, "/#agenda")}
-              className="group inline-flex h-[64px] w-full max-w-[260px] items-center justify-center gap-2 rounded-[6px]  border-2 border-[#C62027] bg-[#C62027] px-[27px] font-archivo text-[16px] font-bold text-white transition-all duration-300 hover:bg-white hover:text-[#C62027] hover:shadow-lg sm:w-auto sm:min-w-[220px]"
+              className="group inline-flex h-[64px] w-full max-w-[260px] items-center justify-center gap-2 rounded-[6px]  border-2 border-[#d52f39] bg-[#d52f39] px-[27px] font-archivo text-[16px] font-bold text-white transition-all duration-300 hover:bg-white hover:text-[#d52f39] hover:shadow-lg sm:w-auto sm:min-w-[220px]"
             >
               <svg
                 aria-hidden="true"
@@ -128,7 +128,7 @@ export default function ContactCTA() {
             {/* <Link
               href="/#speakers"
               onClick={(event) => handleNavigationClick(event, "/#speakers")}
-              className="group inline-flex h-[64px] w-full max-w-[260px] items-center justify-center gap-2 rounded-[6px] border-2 border-[#C62027] bg-[#C62027] px-[27px] font-archivo text-[16px] font-bold text-white transition-all duration-300 hover:bg-white hover:text-[#C62027] hover:shadow-lg sm:w-auto sm:min-w-[220px]"
+              className="group inline-flex h-[64px] w-full max-w-[260px] items-center justify-center gap-2 rounded-[6px] border-2 border-[#d52f39] bg-[#d52f39] px-[27px] font-archivo text-[16px] font-bold text-white transition-all duration-300 hover:bg-white hover:text-[#d52f39] hover:shadow-lg sm:w-auto sm:min-w-[220px]"
             >
               <i
                 aria-hidden="true"

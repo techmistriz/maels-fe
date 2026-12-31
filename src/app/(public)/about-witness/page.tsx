@@ -17,7 +17,7 @@ export default function AboutWitnessPage() {
       <section className=" w-full bg-white">
         <div className="mx-auto max-w-[1155px] px-5 pb-16 pt-4">
           <div className="text-center">
-            <p className="text-[30px] font-semibold leading-[1.2] text-[#C62027]">
+            <p className="text-[30px] font-semibold leading-[1.2] text-[#d52f39]">
               Your Witness Please
             </p>
 
@@ -25,7 +25,7 @@ export default function AboutWitnessPage() {
               Why Lex Witness?
             </h2>
 
-            <div className="mx-auto mt-4 h-[3px] w-[120px] bg-[#C9060A]" />
+            <div className="mx-auto mt-4 h-[3px] w-[120px] bg-[#d52f39]" />
           </div>
 
           <div className="mt-6 font-roboto text-[16px] leading-[1.65] text-[#7A7A7A]">
@@ -73,7 +73,7 @@ export default function AboutWitnessPage() {
               <br />
               Bhupinder Kaur | +91-9654155065 |{" "}
               <a
-                className="text-[#c9060a]"
+                className="text-[#d52f39]"
                 href="mailto:bhupinder@witnesslive.in"
               >
                 bhupinder@witnesslive.in
@@ -81,7 +81,7 @@ export default function AboutWitnessPage() {
               <br />
               Neelima Maheshwari | +91-8800841600 |{" "}
               <a
-                className="text-[#c9060a]"
+                className="text-[#d52f39]"
                 href="mailto:neelima.maheshwari@witnesslive.in"
               >
                 neelima.maheshwari@witnesslive.in
