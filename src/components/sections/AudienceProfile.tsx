@@ -14,13 +14,13 @@ export default function AudienceProfile() {
       id="audience-profile"
     >
       <div className="relative z-10 mx-auto px-5 text-center">
-        <p className="mb-[8px] text-[18px] font-semibold leading-tight text-[#C62027] sm:text-[32px]">
+        <p className="mb-[8px] text-[18px] font-semibold leading-tight text-[#d52f39] sm:text-[32px]">
           Network with a Perfect Blend of Legal Professionals.
         </p>
         <h2 className="text-[30px] font-bold leading-[1.15] text-[#1a1a1a] sm:text-[45px] font-poppins">
           Key Profiles
         </h2>
-        <div className="mx-auto mt-[15px] h-[3px] w-[95px] bg-[#C62027]" />
+        <div className="mx-auto mt-[15px] h-[3px] w-[95px] bg-[#d52f39]" />
       </div>
 
       <div className="relative z-10 mx-auto mt-[60px] flex max-w-[1170] flex-col justify-center gap-[16px] px-5 md:flex-row md:gap-[20px]">

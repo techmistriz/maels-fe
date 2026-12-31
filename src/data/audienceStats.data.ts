@@ -1,8 +1,8 @@
 import type { Stat } from "@/src/types";
 
 export const stats: Stat[] = [
-  { value: 100, suffix: "+", label: "Delegates", suffixColor: "#C62027" },
-  { value: 30, suffix: "+", label: "Speakers", suffixColor: "#C62027" },
+  { value: 100, suffix: "+", label: "Delegates", suffixColor: "#d52f39" },
+  { value: 30, suffix: "+", label: "Speakers", suffixColor: "#d52f39" },
   {
     value: 12,
     suffix: "+",

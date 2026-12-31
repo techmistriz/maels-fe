@@ -8,7 +8,7 @@ import {
 import Link from "next/link";
 
 const socialClass =
-  "flex size-8 shrink-0 items-center justify-center rounded border border-[#f4f4f4] text-[#C62027] transition-colors hover:border-[#C62027] hover:bg-[#C62027] hover:text-white";
+  "flex size-8 shrink-0 items-center justify-center rounded border border-[#f4f4f4] text-[#d52f39] transition-colors hover:border-[#d52f39] hover:bg-[#d52f39] hover:text-white";
 
 export default function Footer() {
   return (
@@ -17,7 +17,7 @@ export default function Footer() {
       <div className="mx-auto grid min-h-[523px] w-[1125px] max-w-[calc(100%-40px)] grid-cols-[300px_500px_250px] gap-5 pt-12 max-lg:w-[calc(100%-40px)] max-lg:grid-cols-1 max-lg:gap-10 max-lg:pt-10 max-sm:w-[calc(100%-30px)] max-sm:gap-9 max-sm:pt-9">
         {/* Contact */}
         <div>
-          <h3 className="mb-4 text-lg font-bold text-[#C62027]">CONTACT</h3>
+          <h3 className="mb-4 text-lg font-bold text-[#d52f39]">CONTACT</h3>
 
           {contactPeople.map((person) => (
             <div key={person.email} className="mb-6 text-[15px]">
@@ -29,7 +29,7 @@ export default function Footer() {
 
               <a
                 href={`mailto:${person.email}`}
-                className="block break-all font-semibold leading-relaxed text-white underline hover:text-[#C62027]"
+                className="block break-all font-semibold leading-relaxed text-white underline hover:text-[#d52f39]"
               >
                 {person.email}
               </a>
@@ -100,7 +100,7 @@ export default function Footer() {
 
         {/* Summit Showcase */}
         <div>
-          <h3 className="mb-4 text-lg font-bold text-[#C62027]">
+          <h3 className="mb-4 text-lg font-bold text-[#d52f39]">
             Lex Witness Summits Showcase
           </h3>
 
@@ -123,7 +123,7 @@ export default function Footer() {
                 To access past editions, visit{" "}
                 <a
                   href={summit.linkHref}
-                  className="text-[#C62027] hover:underline"
+                  className="text-[#d52f39] hover:underline"
                 >
                   {summit.linkLabel}
                 </a>
@@ -134,7 +134,7 @@ export default function Footer() {
 
         {/* Explore */}
         <div>
-          <h3 className="mb-4 text-lg font-bold text-[#C62027]">
+          <h3 className="mb-4 text-lg font-bold text-[#d52f39]">
             EXPLORE FURTHER!
           </h3>
 
@@ -157,7 +157,7 @@ export default function Footer() {
               <Link
                 key={item.label}
                 href={item.href}
-                className="flex min-h-10 w-[200px] shrink-0 items-center justify-center rounded border border-[#f4f4f4] px-3 text-sm font-bold hover:border-[#C62027] hover:bg-[#C62027] hover:text-white"
+                className="flex min-h-10 w-[200px] shrink-0 items-center justify-center rounded border border-[#f4f4f4] px-3 text-sm font-bold hover:border-[#d52f39] hover:bg-[#d52f39] hover:text-white"
               >
                 {item.label}
               </Link>
@@ -192,14 +192,14 @@ export default function Footer() {
           <div className="grid w-full grid-cols-2 justify-items-center gap-3 text-center lg:flex lg:flex-1 lg:justify-center lg:gap-[18px]">
             <Link
               href="/about-witness"
-              className="font-medium hover:text-[#C62027]"
+              className="font-medium hover:text-[#d52f39]"
             >
               About Lex Witness
             </Link>
 
             <Link
               href="/summit-secretariat"
-              className="font-medium hover:text-[#C62027]"
+              className="font-medium hover:text-[#d52f39]"
             >
               Summit Secretariat
             </Link>
